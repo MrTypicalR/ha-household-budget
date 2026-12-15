@@ -1,0 +1,15 @@
+{
+  "domain": "household_budget",
+  "name": "Household Budget",
+  "after_dependencies": ["frontend", "mobile_app", "todo"],
+  "codeowners": ["@MrTypicalR"],
+  "config_flow": true,
+  "dependencies": ["http", "websocket_api"],
+  "documentation": "https://github.com/MrTypicalR/ha-household-budget",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/MrTypicalR/ha-household-budget/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

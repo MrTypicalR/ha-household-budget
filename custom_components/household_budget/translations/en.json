@@ -1,0 +1,147 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Household budget",
+        "description": "Keep track of what comes in, what goes out and what is left, per person and together. You add the items on the dashboard card.",
+        "data": {
+          "name": "Name",
+          "people": "People",
+          "begin_day": "Begin day"
+        },
+        "data_description": {
+          "name": "Used for the devices, such as Budget and Budget Ann.",
+          "people": "One name per field. Each person gets their own page and period.",
+          "begin_day": "Day of the month on which a new period begins, usually when the salary comes in. Each person can change it later on the card."
+        }
+      }
+    },
+    "error": {
+      "no_people": "Enter at least one name.",
+      "duplicate_people": "Two names are the same."
+    },
+    "abort": {
+      "single_instance_allowed": "The household budget is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Household budget",
+        "menu_options": {
+          "notifications": "Reminders",
+          "people": "People"
+        }
+      },
+      "notifications": {
+        "title": "Reminders",
+        "description": "A push message for items you pay yourself (no direct debit): on the day itself, and again later if it is still not ticked off. It has a Paid button and never shows an amount. Below the settings, choose the phones of each person.",
+        "data": {
+          "notify": "Send reminders",
+          "notify_time": "Time",
+          "reminder_days": "Remind again after (days)",
+          "open_path": "Open on tap"
+        },
+        "data_description": {
+          "reminder_days": "0 means no second reminder.",
+          "open_path": "Dashboard path to open when you tap the message, such as /lovelace/budget. Leave empty to just open the app."
+        }
+      },
+      "people": {
+        "title": "People",
+        "description": "Add a name to add a person. Someone who already has items cannot be removed.",
+        "data": {
+          "people": "People"
+        }
+      }
+    },
+    "error": {
+      "no_people": "Enter at least one name.",
+      "duplicate_people": "Two names are the same.",
+      "person_has_data": "This person has items, recurring items or earlier periods, so they cannot be removed.",
+      "not_loaded": "The budget is not loaded right now, so nobody can be removed."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "left": { "name": "Left" },
+      "left_per_week": { "name": "Left per week" },
+      "to_pay": { "name": "To pay" },
+      "income": { "name": "Income" },
+      "fixed_costs": { "name": "Fixed costs" },
+      "variable_costs": { "name": "Variable costs" },
+      "costs": { "name": "Costs" },
+      "savings": { "name": "Savings" },
+      "wishlist": { "name": "Wishlist" },
+      "period_start": { "name": "Period start" },
+      "next_period": { "name": "Next period" }
+    }
+  },
+  "exceptions": {
+    "not_loaded": { "message": "The household budget is not loaded." },
+    "unknown_person": { "message": "There is no person {person} in the budget." },
+    "unknown_item": { "message": "Item {item} was not found." },
+    "unknown_period": { "message": "That earlier period was not found." },
+    "name_required": { "message": "Enter a name." },
+    "start_before_period": { "message": "The start lies before the running period." },
+    "person_has_data": { "message": "{person} already has items. Use replace to overwrite them." },
+    "wishlist_has_data": { "message": "The wishlist is not empty. Use replace to overwrite it." }
+  },
+  "selector": {
+    "kind": {
+      "options": {
+        "fixed": "Fixed costs",
+        "variable": "Variable costs",
+        "income": "Income",
+        "savings": "Savings"
+      }
+    }
+  },
+  "services": {
+    "start_new_period": {
+      "name": "Start a new period",
+      "description": "Starts a new budget period for a person: the running period goes to the earlier periods and the recurring items of the new one are added.",
+      "fields": {
+        "person": { "name": "Person", "description": "Id of the person, such as ann." },
+        "start": { "name": "Start", "description": "First day of the new period. Default: today." }
+      }
+    },
+    "add_item": {
+      "name": "Add an item",
+      "description": "Adds an item to the budget of a person.",
+      "fields": {
+        "person": { "name": "Person", "description": "Id of the person, such as ann." },
+        "name": { "name": "Name", "description": "What it is." },
+        "amount": { "name": "Amount", "description": "The amount." },
+        "kind": { "name": "Kind", "description": "Fixed costs, variable costs, income or savings." },
+        "date": { "name": "Date", "description": "Default: today." },
+        "paid": { "name": "Paid", "description": "Already paid or received." },
+        "category": { "name": "Category", "description": "Optional category." },
+        "manual": { "name": "Pay yourself", "description": "There is no direct debit; you get a reminder." }
+      }
+    },
+    "mark_paid": {
+      "name": "Mark as paid",
+      "description": "Ticks an item off as paid or received, or a wish as bought.",
+      "fields": {
+        "item_id": { "name": "Item", "description": "Id of the item." },
+        "paid": { "name": "Paid", "description": "Off to untick it." }
+      }
+    },
+    "import_todo_lists": {
+      "name": "Import from to-do lists",
+      "description": "Copies the budget of one person from the to-do lists of the earlier budget card (JSON in the description). The lists themselves are not changed.",
+      "fields": {
+        "person": { "name": "Person", "description": "Id of the person in this budget; also the person in the old archive." },
+        "items_list": { "name": "Items", "description": "The list with the items of the person." },
+        "recurring_list": { "name": "Recurring items", "description": "The list with the recurring items of the person." },
+        "archive_list": { "name": "Earlier periods", "description": "The archive list; only the periods of this person are copied." },
+        "wishlist_list": { "name": "Wishlist", "description": "The wishlist. It is shared, so import it only once." },
+        "begin_day": { "name": "Begin day", "description": "Begin day of the person." },
+        "period_start": { "name": "Period start", "description": "Start of the running period." },
+        "next_period": { "name": "Next period", "description": "Start of the next period." },
+        "replace": { "name": "Replace", "description": "Overwrite what the person (or the wishlist) already has." }
+      }
+    }
+  }
+}

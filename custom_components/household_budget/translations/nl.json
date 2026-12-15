@@ -1,0 +1,147 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Huishoudbudget",
+        "description": "Houd bij wat er binnenkomt, wat eruit gaat en wat er overblijft, per persoon en samen. De posten voeg je toe op de dashboardkaart.",
+        "data": {
+          "name": "Naam",
+          "people": "Personen",
+          "begin_day": "Begindag"
+        },
+        "data_description": {
+          "name": "Voor de apparaten, zoals Budget en Budget Ann.",
+          "people": "Eén naam per veld. Iedereen krijgt een eigen pagina en periode.",
+          "begin_day": "Dag van de maand waarop een nieuwe periode begint, meestal als het salaris komt. Ieder kan dit later op de kaart aanpassen."
+        }
+      }
+    },
+    "error": {
+      "no_people": "Vul minstens één naam in.",
+      "duplicate_people": "Twee namen zijn hetzelfde."
+    },
+    "abort": {
+      "single_instance_allowed": "Het huishoudbudget is al ingesteld."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Huishoudbudget",
+        "menu_options": {
+          "notifications": "Meldingen",
+          "people": "Personen"
+        }
+      },
+      "notifications": {
+        "title": "Meldingen",
+        "description": "Een pushmelding voor posten die je zelf betaalt (geen incasso): op de dag zelf, en later nog een keer als hij dan nog niet is afgevinkt. Met de knop Paid, en zonder bedrag. Kies onder de instellingen per persoon de telefoons.",
+        "data": {
+          "notify": "Meldingen sturen",
+          "notify_time": "Tijd",
+          "reminder_days": "Nog een keer na (dagen)",
+          "open_path": "Openen bij een tik"
+        },
+        "data_description": {
+          "reminder_days": "0 betekent geen tweede melding.",
+          "open_path": "Pad van het dashboard dat opent als je op de melding tikt, zoals /lovelace/budget. Laat leeg om alleen de app te openen."
+        }
+      },
+      "people": {
+        "title": "Personen",
+        "description": "Voeg een naam toe om iemand toe te voegen. Iemand die al posten heeft, kan niet weg.",
+        "data": {
+          "people": "Personen"
+        }
+      }
+    },
+    "error": {
+      "no_people": "Vul minstens één naam in.",
+      "duplicate_people": "Twee namen zijn hetzelfde.",
+      "person_has_data": "Deze persoon heeft posten, vaste posten of eerdere periodes, en kan dus niet weg.",
+      "not_loaded": "Het budget is nu niet geladen, dus er kan niemand weg."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "left": { "name": "Over" },
+      "left_per_week": { "name": "Over per week" },
+      "to_pay": { "name": "Nog te betalen" },
+      "income": { "name": "Inkomsten" },
+      "fixed_costs": { "name": "Vaste kosten" },
+      "variable_costs": { "name": "Losse kosten" },
+      "costs": { "name": "Kosten" },
+      "savings": { "name": "Sparen" },
+      "wishlist": { "name": "Wensenlijst" },
+      "period_start": { "name": "Begin periode" },
+      "next_period": { "name": "Volgende periode" }
+    }
+  },
+  "exceptions": {
+    "not_loaded": { "message": "Het huishoudbudget is niet geladen." },
+    "unknown_person": { "message": "Er is geen persoon {person} in het budget." },
+    "unknown_item": { "message": "Post {item} is niet gevonden." },
+    "unknown_period": { "message": "Die eerdere periode is niet gevonden." },
+    "name_required": { "message": "Vul een naam in." },
+    "start_before_period": { "message": "De startdatum ligt voor de lopende periode." },
+    "person_has_data": { "message": "{person} heeft al posten. Gebruik vervangen om ze te overschrijven." },
+    "wishlist_has_data": { "message": "De wensenlijst is niet leeg. Gebruik vervangen om hem te overschrijven." }
+  },
+  "selector": {
+    "kind": {
+      "options": {
+        "fixed": "Vaste kosten",
+        "variable": "Losse kosten",
+        "income": "Inkomsten",
+        "savings": "Sparen"
+      }
+    }
+  },
+  "services": {
+    "start_new_period": {
+      "name": "Nieuwe periode beginnen",
+      "description": "Begint een nieuwe budgetperiode voor een persoon: de lopende periode gaat naar de eerdere periodes en de vaste posten van de nieuwe komen erbij.",
+      "fields": {
+        "person": { "name": "Persoon", "description": "Id van de persoon, zoals ann." },
+        "start": { "name": "Start", "description": "Eerste dag van de nieuwe periode. Standaard: vandaag." }
+      }
+    },
+    "add_item": {
+      "name": "Post toevoegen",
+      "description": "Voegt een post toe aan het budget van een persoon.",
+      "fields": {
+        "person": { "name": "Persoon", "description": "Id van de persoon, zoals ann." },
+        "name": { "name": "Naam", "description": "Wat het is." },
+        "amount": { "name": "Bedrag", "description": "Het bedrag." },
+        "kind": { "name": "Soort", "description": "Vaste kosten, losse kosten, inkomsten of sparen." },
+        "date": { "name": "Datum", "description": "Standaard: vandaag." },
+        "paid": { "name": "Betaald", "description": "Al betaald of ontvangen." },
+        "category": { "name": "Categorie", "description": "Categorie, als je wilt." },
+        "manual": { "name": "Zelf betalen", "description": "Er is geen incasso; je krijgt een melding." }
+      }
+    },
+    "mark_paid": {
+      "name": "Afvinken",
+      "description": "Vinkt een post af als betaald of ontvangen, of een wens als gekocht.",
+      "fields": {
+        "item_id": { "name": "Post", "description": "Id van de post." },
+        "paid": { "name": "Betaald", "description": "Uit om het vinkje weg te halen." }
+      }
+    },
+    "import_todo_lists": {
+      "name": "Overnemen uit to-do-lijsten",
+      "description": "Kopieert het budget van één persoon uit de to-do-lijsten van de eerdere budgetkaart (JSON in de beschrijving). De lijsten zelf blijven zoals ze zijn.",
+      "fields": {
+        "person": { "name": "Persoon", "description": "Id van de persoon in dit budget; ook de persoon in het oude archief." },
+        "items_list": { "name": "Posten", "description": "De lijst met de posten van de persoon." },
+        "recurring_list": { "name": "Vaste posten", "description": "De lijst met de vaste posten van de persoon." },
+        "archive_list": { "name": "Eerdere periodes", "description": "De archieflijst; alleen de periodes van deze persoon worden gekopieerd." },
+        "wishlist_list": { "name": "Wensenlijst", "description": "De wensenlijst. Die is gedeeld, dus neem hem maar één keer over." },
+        "begin_day": { "name": "Begindag", "description": "Begindag van de persoon." },
+        "period_start": { "name": "Begin periode", "description": "Begin van de lopende periode." },
+        "next_period": { "name": "Volgende periode", "description": "Begin van de volgende periode." },
+        "replace": { "name": "Vervangen", "description": "Overschrijf wat de persoon (of de wensenlijst) al heeft." }
+      }
+    }
+  }
+}

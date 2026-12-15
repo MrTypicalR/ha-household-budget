@@ -1,0 +1,23 @@
+{
+  "entity": {
+    "sensor": {
+      "left": { "default": "mdi:wallet" },
+      "left_per_week": { "default": "mdi:calendar-week" },
+      "to_pay": { "default": "mdi:cash-clock" },
+      "income": { "default": "mdi:cash-plus" },
+      "fixed_costs": { "default": "mdi:repeat" },
+      "variable_costs": { "default": "mdi:cart" },
+      "costs": { "default": "mdi:cash-minus" },
+      "savings": { "default": "mdi:piggy-bank" },
+      "wishlist": { "default": "mdi:gift" },
+      "period_start": { "default": "mdi:calendar-start" },
+      "next_period": { "default": "mdi:calendar-arrow-right" }
+    }
+  },
+  "services": {
+    "start_new_period": { "service": "mdi:calendar-refresh" },
+    "add_item": { "service": "mdi:cash-plus" },
+    "mark_paid": { "service": "mdi:check-circle" },
+    "import_todo_lists": { "service": "mdi:import" }
+  }
+}

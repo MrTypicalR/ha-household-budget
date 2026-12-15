@@ -1,0 +1,116 @@
+<!doctype html>
+<!--
+  Preview of the Household Budget card with made-up data (tests/preview-data.json), outside Home Assistant.
+  Serve this folder with a web server, for example: python -m http.server --directory <repo>, and open /tests/card-preview.html.
+  The websocket is faked: changes are applied in memory and the last command is shown at the bottom.
+-->
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Household Budget card preview</title>
+<style>
+  :root {
+    --primary-color: #03a9f4; --text-primary-color: #fff; --primary-text-color: #212121; --secondary-text-color: #727272;
+    --primary-background-color: #fafafa; --card-background-color: #fff; --secondary-background-color: #e5e5e5;
+    --divider-color: rgba(0, 0, 0, 0.12); --error-color: #db4437;
+  }
+  body.dark {
+    --primary-text-color: #e1e1e1; --secondary-text-color: #9b9b9b; --primary-background-color: #111;
+    --card-background-color: #1c1c1c; --secondary-background-color: #282828; --divider-color: rgba(225, 225, 225, 0.12);
+  }
+  body { margin: 0; padding: 8px; font-family: Roboto, system-ui, sans-serif; background: var(--primary-background-color); color: var(--primary-text-color); }
+  .bar { display: flex; gap: 8px; margin: 4px 12px; flex-wrap: wrap; }
+  pre { margin: 12px; padding: 8px; font-size: 12px; background: var(--secondary-background-color); white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<div class="bar">
+  <button id="theme">Light / dark</button>
+  <button id="reload">Integration reload</button>
+  <label>User <select id="user"><option>Ann</option><option>Bob</option><option>Admin</option></select></label>
+</div>
+<household-budget-card id="card"></household-budget-card>
+<pre id="log">No commands yet.</pre>
+<script>
+  customElements.define('ha-card', class extends HTMLElement {
+    constructor() {
+      super();
+      this.attachShadow({ mode: 'open' }).innerHTML =
+        '<style>:host{display:block;background:var(--card-background-color);border-radius:12px;padding:inherit;' +
+        'box-shadow:0 0 0 1px var(--divider-color);color:var(--primary-text-color)}</style><slot></slot>';
+    }
+  });
+  customElements.define('ha-icon', class extends HTMLElement {
+    connectedCallback() {
+      Object.assign(this.style, { display: 'inline-block', width: 'var(--mdc-icon-size, 24px)', height: 'var(--mdc-icon-size, 24px)',
+        borderRadius: '30%', background: 'currentColor', opacity: '0.4' });
+    }
+  });
+</script>
+<script src="../custom_components/household_budget/frontend/household-budget-card.js"></script>
+<script type="module">
+  const D = await fetch('preview-data.json').then((r) => r.json());
+  const log = document.getElementById('log');
+  let subs = [];
+  const copy = () => JSON.parse(JSON.stringify(D));
+  const emit = () => subs.forEach((cb) => cb(copy()));
+  const all = () => [...D.items, ...D.archive.flatMap((p) => p.items), ...D.recurring, ...D.wishlist];
+  const uid = () => Math.random().toString(16).slice(2);
+  const upsert = (list, x, person) => {
+    const old = list.find((y) => y.id === x.id);
+    if (old) { Object.keys(old).forEach((k) => { if (!['id', 'person'].includes(k)) delete old[k]; }); Object.assign(old, x, { id: old.id, person: old.person }); return old.id; }
+    const nieuw = { ...x, id: uid(), ...(person ? { person } : {}) };
+    list.push(nieuw);
+    return nieuw.id;
+  };
+  const hass = {
+    user: { name: 'Ann' },
+    connection: {
+      subscribeMessage(cb, msg) {
+        log.textContent = `subscribe ${JSON.stringify(msg)}`;
+        subs.push(cb);
+        setTimeout(() => cb(copy()), 100);
+        return Promise.resolve(() => { subs = subs.filter((f) => f !== cb); });
+      },
+    },
+    async callWS(msg) {
+      log.textContent = JSON.stringify(msg, null, 1);
+      const kind = msg.type.split('/')[1];
+      let result = null;
+      if (kind === 'set_paid') {
+        all().filter((x) => msg.ids.includes(x.id)).forEach((x) => { x['bought' in x ? 'bought' : 'paid'] = msg.paid; });
+      } else if (kind === 'save_item') {
+        const period = D.archive.find((p) => p.id === msg.period_id || p.items.some((x) => x.id === msg.item.id));
+        result = { id: upsert(period ? period.items : D.items, msg.item, msg.item.person) };
+      } else if (kind === 'save_recurring') {
+        result = { id: upsert(D.recurring, msg.item, msg.item.person) };
+      } else if (kind === 'save_wish') {
+        result = { id: upsert(D.wishlist, msg.wish) };
+      } else if (kind === 'delete') {
+        D.items = D.items.filter((x) => x.id !== msg.id);
+        D.recurring = D.recurring.filter((x) => x.id !== msg.id);
+        D.wishlist = D.wishlist.filter((x) => x.id !== msg.id);
+        D.archive.forEach((p) => { p.items = p.items.filter((x) => x.id !== msg.id); });
+      } else if (kind === 'set_begin_day') {
+        D.people.find((p) => p.id === msg.person).begin_day = msg.day;
+      } else if (kind === 'start_period') {
+        throw new Error('Not in the preview');
+      }
+      emit();
+      return result;
+    },
+  };
+  const card = document.getElementById('card');
+  card.setConfig({ type: 'custom:household-budget-card' });
+  card.hass = hass;
+  document.getElementById('theme').onclick = () => document.body.classList.toggle('dark');
+  document.getElementById('reload').onclick = () => subs.forEach((cb) => cb({ reload: true }));
+  document.getElementById('user').onchange = (e) => {
+    card.setConfig({ type: 'custom:household-budget-card' });
+    card._blad = null;
+    card.hass = { ...hass, user: { name: e.target.value } };
+  };
+</script>
+</body>
+</html>

@@ -1,0 +1,2262 @@
+{
+ "title": "Budget",
+ "today": "2026-12-15",
+ "currency": "EUR",
+ "people": [
+  {
+   "id": "ann",
+   "name": "Ann",
+   "begin_day": 21,
+   "start": "2026-11-21",
+   "next_start": "2026-12-21"
+  },
+  {
+   "id": "bob",
+   "name": "Bob",
+   "begin_day": 24,
+   "start": "2026-11-24",
+   "next_start": "2026-12-24"
+  }
+ ],
+ "items": [
+  {
+   "person": "ann",
+   "name": "Salary",
+   "amount": 2400.0,
+   "kind": "income",
+   "id": "a0fb5881f56b4768bbe2711d84d30e6b",
+   "date": "2026-11-21",
+   "paid": true,
+   "ref": "27cdc177a0074e9cbaf254b6ea778835@2026-11-21"
+  },
+  {
+   "person": "ann",
+   "name": "Savings",
+   "amount": 200.0,
+   "kind": "savings",
+   "id": "1d8c2743b92e4610a7ad48f804f426a3",
+   "date": "2026-11-21",
+   "paid": true,
+   "ref": "6aeb139e016841399703f59eba12252a@2026-11-21"
+  },
+  {
+   "person": "ann",
+   "name": "Gym",
+   "amount": 30.0,
+   "kind": "fixed",
+   "manual": true,
+   "category": "Sport",
+   "id": "9d06a9947f89416687e6caee171b9619",
+   "date": "2026-11-28",
+   "paid": false,
+   "ref": "78183dfdc12f4a06afe36221897448f3@2026-11-28"
+  },
+  {
+   "person": "ann",
+   "name": "Health insurance",
+   "amount": 140.0,
+   "kind": "fixed",
+   "category": "Care",
+   "id": "fae1c6c31fb34203947b5fb75f268d67",
+   "date": "2026-12-01",
+   "paid": true,
+   "ref": "2da0a393ed3b4748ad956c9fc3a1898f@2026-12-01"
+  },
+  {
+   "person": "ann",
+   "name": "Rent",
+   "amount": 650.0,
+   "kind": "fixed",
+   "mutual": true,
+   "category": "Housing",
+   "id": "e0503060660c493fb3c64efb66273f97",
+   "date": "2026-12-01",
+   "paid": true,
+   "ref": "0d59a47793a243a99d85440dadf83a52@2026-12-01"
+  },
+  {
+   "person": "ann",
+   "name": "Phone",
+   "amount": 18.0,
+   "kind": "fixed",
+   "category": "Subscriptions",
+   "supplier": "Telco",
+   "id": "00c6b08763604b29a2997a3986a33b59",
+   "date": "2026-12-05",
+   "paid": true,
+   "ref": "fdc95ba2411549e3af4448e5baa712af@2026-12-05"
+  },
+  {
+   "person": "bob",
+   "name": "Salary",
+   "amount": 2100.0,
+   "kind": "income",
+   "id": "5abca4a6db284d599da8f49c12fd3d6e",
+   "date": "2026-11-24",
+   "paid": true,
+   "ref": "aa3575bd362f46c59ca2539740932ecb@2026-11-24"
+  },
+  {
+   "person": "bob",
+   "name": "Rent",
+   "amount": 1300.0,
+   "kind": "fixed",
+   "category": "Housing",
+   "id": "6992673fb28e4f1bb97bf1b72febe188",
+   "date": "2026-12-01",
+   "paid": true,
+   "ref": "cb71c0298bd444c9888c1c5d1db42507@2026-12-01"
+  },
+  {
+   "person": "bob",
+   "name": "Rent share",
+   "amount": 650.0,
+   "kind": "income",
+   "mutual": true,
+   "id": "f3bd9a8485994298974e859dd2b0e5e1",
+   "date": "2026-12-01",
+   "paid": true,
+   "ref": "a0418709c6754324bf200f83542e4483@2026-12-01"
+  },
+  {
+   "person": "bob",
+   "name": "Energy",
+   "amount": 95.0,
+   "kind": "fixed",
+   "category": "Housing",
+   "id": "5dbe86945c3748818ec42fc4661eee94",
+   "date": "2026-12-10",
+   "paid": true,
+   "ref": "ca2dde222ead4a6a960e7e15df352c89@2026-12-10"
+  },
+  {
+   "person": "bob",
+   "name": "Streaming",
+   "amount": 14.0,
+   "kind": "fixed",
+   "credit_card": true,
+   "category": "Subscriptions",
+   "id": "d932366beb754d9db7eb53f2c9a0ee8d",
+   "date": "2026-12-15",
+   "paid": true,
+   "ref": "3f2886a9bd3e4c5cb1ef2d4ef6f52398@2026-12-15"
+  },
+  {
+   "person": "bob",
+   "name": "Car insurance",
+   "amount": 60.0,
+   "kind": "fixed",
+   "manual": true,
+   "category": "Car",
+   "id": "ba3a102853e84532ac94f92089ad9b61",
+   "date": "2026-12-20",
+   "paid": false,
+   "ref": "a20d06175f4c4520a4de3e90b8ee5c47@2026-12-20"
+  },
+  {
+   "id": "84634d8520e34c3abc9719d45ae69e9a",
+   "person": "ann",
+   "name": "Groceries",
+   "date": "2026-12-02",
+   "amount": 64.3,
+   "kind": "variable",
+   "paid": true
+  },
+  {
+   "id": "2d11169c9d2443c5988d7b3500be5a9e",
+   "person": "ann",
+   "name": "Present",
+   "date": "2026-12-11",
+   "amount": 25.0,
+   "kind": "variable",
+   "paid": true
+  },
+  {
+   "id": "b0e4a96c65f14002a98929c6960c3c31",
+   "person": "bob",
+   "name": "Groceries",
+   "date": "2026-12-08",
+   "amount": 81.15,
+   "kind": "variable",
+   "paid": true
+  },
+  {
+   "id": "29bb48828b494e4483488961a79ee5a8",
+   "person": "bob",
+   "name": "Fuel",
+   "date": "2026-12-12",
+   "amount": 55.0,
+   "kind": "variable",
+   "paid": true
+  },
+  {
+   "id": "85ada2cee5b04f04b680fdb66c1c3a56",
+   "person": "ann",
+   "name": "Dentist",
+   "date": "2027-01-08",
+   "amount": 85.0,
+   "kind": "fixed",
+   "paid": false,
+   "manual": true,
+   "category": "Care"
+  }
+ ],
+ "recurring": [
+  {
+   "id": "27cdc177a0074e9cbaf254b6ea778835",
+   "person": "ann",
+   "name": "Salary",
+   "amount": 2400.0,
+   "kind": "income",
+   "day": 0
+  },
+  {
+   "id": "0d59a47793a243a99d85440dadf83a52",
+   "person": "ann",
+   "name": "Rent",
+   "amount": 650.0,
+   "kind": "fixed",
+   "day": 1,
+   "mutual": true,
+   "category": "Housing"
+  },
+  {
+   "id": "2da0a393ed3b4748ad956c9fc3a1898f",
+   "person": "ann",
+   "name": "Health insurance",
+   "amount": 140.0,
+   "kind": "fixed",
+   "day": 1,
+   "category": "Care"
+  },
+  {
+   "id": "fdc95ba2411549e3af4448e5baa712af",
+   "person": "ann",
+   "name": "Phone",
+   "amount": 18.0,
+   "kind": "fixed",
+   "day": 5,
+   "category": "Subscriptions",
+   "supplier": "Telco"
+  },
+  {
+   "id": "78183dfdc12f4a06afe36221897448f3",
+   "person": "ann",
+   "name": "Gym",
+   "amount": 30.0,
+   "kind": "fixed",
+   "day": 28,
+   "manual": true,
+   "category": "Sport"
+  },
+  {
+   "id": "6aeb139e016841399703f59eba12252a",
+   "person": "ann",
+   "name": "Savings",
+   "amount": 200.0,
+   "kind": "savings",
+   "day": 0
+  },
+  {
+   "id": "aa3575bd362f46c59ca2539740932ecb",
+   "person": "bob",
+   "name": "Salary",
+   "amount": 2100.0,
+   "kind": "income",
+   "day": 0
+  },
+  {
+   "id": "a0418709c6754324bf200f83542e4483",
+   "person": "bob",
+   "name": "Rent share",
+   "amount": 650.0,
+   "kind": "income",
+   "day": 1,
+   "mutual": true
+  },
+  {
+   "id": "cb71c0298bd444c9888c1c5d1db42507",
+   "person": "bob",
+   "name": "Rent",
+   "amount": 1300.0,
+   "kind": "fixed",
+   "day": 1,
+   "category": "Housing"
+  },
+  {
+   "id": "ca2dde222ead4a6a960e7e15df352c89",
+   "person": "bob",
+   "name": "Energy",
+   "amount": 95.0,
+   "kind": "fixed",
+   "day": 10,
+   "category": "Housing"
+  },
+  {
+   "id": "3f2886a9bd3e4c5cb1ef2d4ef6f52398",
+   "person": "bob",
+   "name": "Streaming",
+   "amount": 14.0,
+   "kind": "fixed",
+   "day": 15,
+   "credit_card": true,
+   "category": "Subscriptions"
+  },
+  {
+   "id": "a20d06175f4c4520a4de3e90b8ee5c47",
+   "person": "bob",
+   "name": "Car insurance",
+   "amount": 60.0,
+   "kind": "fixed",
+   "day": 20,
+   "manual": true,
+   "category": "Car"
+  }
+ ],
+ "archive": [
+  {
+   "id": "05c9645f04534f6a8404d5ef96558679",
+   "person": "ann",
+   "start": "2026-10-21",
+   "end": "2026-11-21",
+   "items": [
+    {
+     "person": "ann",
+     "name": "Salary",
+     "amount": 2400.0,
+     "kind": "income",
+     "id": "0eb3a1ceb7fd4af198f47beebc16077e",
+     "date": "2026-10-21",
+     "paid": true,
+     "ref": "27cdc177a0074e9cbaf254b6ea778835@2026-10-21"
+    },
+    {
+     "person": "ann",
+     "name": "Savings",
+     "amount": 200.0,
+     "kind": "savings",
+     "id": "8dc0abff4e0b4dd28ca22a16542be833",
+     "date": "2026-10-21",
+     "paid": true,
+     "ref": "6aeb139e016841399703f59eba12252a@2026-10-21"
+    },
+    {
+     "person": "ann",
+     "name": "Gym",
+     "amount": 30.0,
+     "kind": "fixed",
+     "manual": true,
+     "category": "Sport",
+     "id": "eb681f2ab4814c8ab4362c97f4364539",
+     "date": "2026-10-28",
+     "paid": true,
+     "ref": "78183dfdc12f4a06afe36221897448f3@2026-10-28"
+    },
+    {
+     "person": "ann",
+     "name": "Health insurance",
+     "amount": 140.0,
+     "kind": "fixed",
+     "category": "Care",
+     "id": "08322983cd054c22933dd9836dabf83b",
+     "date": "2026-11-01",
+     "paid": true,
+     "ref": "2da0a393ed3b4748ad956c9fc3a1898f@2026-11-01"
+    },
+    {
+     "person": "ann",
+     "name": "Rent",
+     "amount": 650.0,
+     "kind": "fixed",
+     "mutual": true,
+     "category": "Housing",
+     "id": "4260b8133c234717a5d149c112fafb81",
+     "date": "2026-11-01",
+     "paid": true,
+     "ref": "0d59a47793a243a99d85440dadf83a52@2026-11-01"
+    },
+    {
+     "person": "ann",
+     "name": "Phone",
+     "amount": 18.0,
+     "kind": "fixed",
+     "category": "Subscriptions",
+     "supplier": "Telco",
+     "id": "bc9ca98ef50848c89f4fe9c40921c89f",
+     "date": "2026-11-05",
+     "paid": true,
+     "ref": "fdc95ba2411549e3af4448e5baa712af@2026-11-05"
+    }
+   ]
+  },
+  {
+   "id": "dad43258dcea4229a8694660b758da3b",
+   "person": "bob",
+   "start": "2026-10-24",
+   "end": "2026-11-24",
+   "items": [
+    {
+     "person": "bob",
+     "name": "Salary",
+     "amount": 2100.0,
+     "kind": "income",
+     "id": "a449179243bf4f8d9b3e4673abdda618",
+     "date": "2026-10-24",
+     "paid": true,
+     "ref": "aa3575bd362f46c59ca2539740932ecb@2026-10-24"
+    },
+    {
+     "person": "bob",
+     "name": "Rent",
+     "amount": 1300.0,
+     "kind": "fixed",
+     "category": "Housing",
+     "id": "509df2dc0fe84c12be406a0d0f2a1e06",
+     "date": "2026-11-01",
+     "paid": true,
+     "ref": "cb71c0298bd444c9888c1c5d1db42507@2026-11-01"
+    },
+    {
+     "person": "bob",
+     "name": "Rent share",
+     "amount": 650.0,
+     "kind": "income",
+     "mutual": true,
+     "id": "dbd544b1252444d4837707206b77eca0",
+     "date": "2026-11-01",
+     "paid": true,
+     "ref": "a0418709c6754324bf200f83542e4483@2026-11-01"
+    },
+    {
+     "person": "bob",
+     "name": "Energy",
+     "amount": 95.0,
+     "kind": "fixed",
+     "category": "Housing",
+     "id": "d5a76aea7704414295b2cfad1c911ffd",
+     "date": "2026-11-10",
+     "paid": true,
+     "ref": "ca2dde222ead4a6a960e7e15df352c89@2026-11-10"
+    },
+    {
+     "person": "bob",
+     "name": "Streaming",
+     "amount": 14.0,
+     "kind": "fixed",
+     "credit_card": true,
+     "category": "Subscriptions",
+     "id": "21b87ac379d14ce085056f46de5724ff",
+     "date": "2026-11-15",
+     "paid": true,
+     "ref": "3f2886a9bd3e4c5cb1ef2d4ef6f52398@2026-11-15"
+    },
+    {
+     "person": "bob",
+     "name": "Car insurance",
+     "amount": 60.0,
+     "kind": "fixed",
+     "manual": true,
+     "category": "Car",
+     "id": "a0c36fb657e94fbe926e3bf55428880c",
+     "date": "2026-11-20",
+     "paid": true,
+     "ref": "a20d06175f4c4520a4de3e90b8ee5c47@2026-11-20"
+    }
+   ]
+  }
+ ],
+ "wishlist": [
+  {
+   "id": "afe5517c91c843a4a72c91bdc44de4ed",
+   "name": "Lamp",
+   "amount": 89.0,
+   "priority": 2,
+   "link": "https://example.com",
+   "bought": false
+  },
+  {
+   "id": "7c5ee80466c141dfafd4764901343738",
+   "name": "Weekend away",
+   "amount": 300.0,
+   "priority": 1,
+   "link": "",
+   "bought": false
+  }
+ ],
+ "forecast": {
+  "ann": [
+   {
+    "start": "2026-12-21",
+    "end": "2027-01-21",
+    "items": [
+     {
+      "person": "ann",
+      "name": "Salary",
+      "amount": 2400.0,
+      "kind": "income",
+      "id": null,
+      "date": "2026-12-21",
+      "paid": false,
+      "ref": "27cdc177a0074e9cbaf254b6ea778835@2026-12-21"
+     },
+     {
+      "person": "ann",
+      "name": "Savings",
+      "amount": 200.0,
+      "kind": "savings",
+      "id": null,
+      "date": "2026-12-21",
+      "paid": false,
+      "ref": "6aeb139e016841399703f59eba12252a@2026-12-21"
+     },
+     {
+      "person": "ann",
+      "name": "Gym",
+      "amount": 30.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Sport",
+      "id": null,
+      "date": "2026-12-28",
+      "paid": false,
+      "ref": "78183dfdc12f4a06afe36221897448f3@2026-12-28"
+     },
+     {
+      "person": "ann",
+      "name": "Health insurance",
+      "amount": 140.0,
+      "kind": "fixed",
+      "category": "Care",
+      "id": null,
+      "date": "2027-01-01",
+      "paid": false,
+      "ref": "2da0a393ed3b4748ad956c9fc3a1898f@2027-01-01"
+     },
+     {
+      "person": "ann",
+      "name": "Rent",
+      "amount": 650.0,
+      "kind": "fixed",
+      "mutual": true,
+      "category": "Housing",
+      "id": null,
+      "date": "2027-01-01",
+      "paid": false,
+      "ref": "0d59a47793a243a99d85440dadf83a52@2027-01-01"
+     },
+     {
+      "person": "ann",
+      "name": "Phone",
+      "amount": 18.0,
+      "kind": "fixed",
+      "category": "Subscriptions",
+      "supplier": "Telco",
+      "id": null,
+      "date": "2027-01-05",
+      "paid": false,
+      "ref": "fdc95ba2411549e3af4448e5baa712af@2027-01-05"
+     },
+     {
+      "id": "85ada2cee5b04f04b680fdb66c1c3a56",
+      "person": "ann",
+      "name": "Dentist",
+      "date": "2027-01-08",
+      "amount": 85.0,
+      "kind": "fixed",
+      "paid": false,
+      "manual": true,
+      "category": "Care"
+     }
+    ]
+   },
+   {
+    "start": "2027-01-21",
+    "end": "2027-02-21",
+    "items": [
+     {
+      "person": "ann",
+      "name": "Salary",
+      "amount": 2400.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-01-21",
+      "paid": false,
+      "ref": "27cdc177a0074e9cbaf254b6ea778835@2027-01-21"
+     },
+     {
+      "person": "ann",
+      "name": "Savings",
+      "amount": 200.0,
+      "kind": "savings",
+      "id": null,
+      "date": "2027-01-21",
+      "paid": false,
+      "ref": "6aeb139e016841399703f59eba12252a@2027-01-21"
+     },
+     {
+      "person": "ann",
+      "name": "Gym",
+      "amount": 30.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Sport",
+      "id": null,
+      "date": "2027-01-28",
+      "paid": false,
+      "ref": "78183dfdc12f4a06afe36221897448f3@2027-01-28"
+     },
+     {
+      "person": "ann",
+      "name": "Health insurance",
+      "amount": 140.0,
+      "kind": "fixed",
+      "category": "Care",
+      "id": null,
+      "date": "2027-02-01",
+      "paid": false,
+      "ref": "2da0a393ed3b4748ad956c9fc3a1898f@2027-02-01"
+     },
+     {
+      "person": "ann",
+      "name": "Rent",
+      "amount": 650.0,
+      "kind": "fixed",
+      "mutual": true,
+      "category": "Housing",
+      "id": null,
+      "date": "2027-02-01",
+      "paid": false,
+      "ref": "0d59a47793a243a99d85440dadf83a52@2027-02-01"
+     },
+     {
+      "person": "ann",
+      "name": "Phone",
+      "amount": 18.0,
+      "kind": "fixed",
+      "category": "Subscriptions",
+      "supplier": "Telco",
+      "id": null,
+      "date": "2027-02-05",
+      "paid": false,
+      "ref": "fdc95ba2411549e3af4448e5baa712af@2027-02-05"
+     }
+    ]
+   },
+   {
+    "start": "2027-02-21",
+    "end": "2027-03-21",
+    "items": [
+     {
+      "person": "ann",
+      "name": "Salary",
+      "amount": 2400.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-02-21",
+      "paid": false,
+      "ref": "27cdc177a0074e9cbaf254b6ea778835@2027-02-21"
+     },
+     {
+      "person": "ann",
+      "name": "Savings",
+      "amount": 200.0,
+      "kind": "savings",
+      "id": null,
+      "date": "2027-02-21",
+      "paid": false,
+      "ref": "6aeb139e016841399703f59eba12252a@2027-02-21"
+     },
+     {
+      "person": "ann",
+      "name": "Gym",
+      "amount": 30.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Sport",
+      "id": null,
+      "date": "2027-02-28",
+      "paid": false,
+      "ref": "78183dfdc12f4a06afe36221897448f3@2027-02-28"
+     },
+     {
+      "person": "ann",
+      "name": "Health insurance",
+      "amount": 140.0,
+      "kind": "fixed",
+      "category": "Care",
+      "id": null,
+      "date": "2027-03-01",
+      "paid": false,
+      "ref": "2da0a393ed3b4748ad956c9fc3a1898f@2027-03-01"
+     },
+     {
+      "person": "ann",
+      "name": "Rent",
+      "amount": 650.0,
+      "kind": "fixed",
+      "mutual": true,
+      "category": "Housing",
+      "id": null,
+      "date": "2027-03-01",
+      "paid": false,
+      "ref": "0d59a47793a243a99d85440dadf83a52@2027-03-01"
+     },
+     {
+      "person": "ann",
+      "name": "Phone",
+      "amount": 18.0,
+      "kind": "fixed",
+      "category": "Subscriptions",
+      "supplier": "Telco",
+      "id": null,
+      "date": "2027-03-05",
+      "paid": false,
+      "ref": "fdc95ba2411549e3af4448e5baa712af@2027-03-05"
+     }
+    ]
+   },
+   {
+    "start": "2027-03-21",
+    "end": "2027-04-21",
+    "items": [
+     {
+      "person": "ann",
+      "name": "Salary",
+      "amount": 2400.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-03-21",
+      "paid": false,
+      "ref": "27cdc177a0074e9cbaf254b6ea778835@2027-03-21"
+     },
+     {
+      "person": "ann",
+      "name": "Savings",
+      "amount": 200.0,
+      "kind": "savings",
+      "id": null,
+      "date": "2027-03-21",
+      "paid": false,
+      "ref": "6aeb139e016841399703f59eba12252a@2027-03-21"
+     },
+     {
+      "person": "ann",
+      "name": "Gym",
+      "amount": 30.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Sport",
+      "id": null,
+      "date": "2027-03-28",
+      "paid": false,
+      "ref": "78183dfdc12f4a06afe36221897448f3@2027-03-28"
+     },
+     {
+      "person": "ann",
+      "name": "Health insurance",
+      "amount": 140.0,
+      "kind": "fixed",
+      "category": "Care",
+      "id": null,
+      "date": "2027-04-01",
+      "paid": false,
+      "ref": "2da0a393ed3b4748ad956c9fc3a1898f@2027-04-01"
+     },
+     {
+      "person": "ann",
+      "name": "Rent",
+      "amount": 650.0,
+      "kind": "fixed",
+      "mutual": true,
+      "category": "Housing",
+      "id": null,
+      "date": "2027-04-01",
+      "paid": false,
+      "ref": "0d59a47793a243a99d85440dadf83a52@2027-04-01"
+     },
+     {
+      "person": "ann",
+      "name": "Phone",
+      "amount": 18.0,
+      "kind": "fixed",
+      "category": "Subscriptions",
+      "supplier": "Telco",
+      "id": null,
+      "date": "2027-04-05",
+      "paid": false,
+      "ref": "fdc95ba2411549e3af4448e5baa712af@2027-04-05"
+     }
+    ]
+   },
+   {
+    "start": "2027-04-21",
+    "end": "2027-05-21",
+    "items": [
+     {
+      "person": "ann",
+      "name": "Salary",
+      "amount": 2400.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-04-21",
+      "paid": false,
+      "ref": "27cdc177a0074e9cbaf254b6ea778835@2027-04-21"
+     },
+     {
+      "person": "ann",
+      "name": "Savings",
+      "amount": 200.0,
+      "kind": "savings",
+      "id": null,
+      "date": "2027-04-21",
+      "paid": false,
+      "ref": "6aeb139e016841399703f59eba12252a@2027-04-21"
+     },
+     {
+      "person": "ann",
+      "name": "Gym",
+      "amount": 30.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Sport",
+      "id": null,
+      "date": "2027-04-28",
+      "paid": false,
+      "ref": "78183dfdc12f4a06afe36221897448f3@2027-04-28"
+     },
+     {
+      "person": "ann",
+      "name": "Health insurance",
+      "amount": 140.0,
+      "kind": "fixed",
+      "category": "Care",
+      "id": null,
+      "date": "2027-05-01",
+      "paid": false,
+      "ref": "2da0a393ed3b4748ad956c9fc3a1898f@2027-05-01"
+     },
+     {
+      "person": "ann",
+      "name": "Rent",
+      "amount": 650.0,
+      "kind": "fixed",
+      "mutual": true,
+      "category": "Housing",
+      "id": null,
+      "date": "2027-05-01",
+      "paid": false,
+      "ref": "0d59a47793a243a99d85440dadf83a52@2027-05-01"
+     },
+     {
+      "person": "ann",
+      "name": "Phone",
+      "amount": 18.0,
+      "kind": "fixed",
+      "category": "Subscriptions",
+      "supplier": "Telco",
+      "id": null,
+      "date": "2027-05-05",
+      "paid": false,
+      "ref": "fdc95ba2411549e3af4448e5baa712af@2027-05-05"
+     }
+    ]
+   },
+   {
+    "start": "2027-05-21",
+    "end": "2027-06-21",
+    "items": [
+     {
+      "person": "ann",
+      "name": "Salary",
+      "amount": 2400.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-05-21",
+      "paid": false,
+      "ref": "27cdc177a0074e9cbaf254b6ea778835@2027-05-21"
+     },
+     {
+      "person": "ann",
+      "name": "Savings",
+      "amount": 200.0,
+      "kind": "savings",
+      "id": null,
+      "date": "2027-05-21",
+      "paid": false,
+      "ref": "6aeb139e016841399703f59eba12252a@2027-05-21"
+     },
+     {
+      "person": "ann",
+      "name": "Gym",
+      "amount": 30.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Sport",
+      "id": null,
+      "date": "2027-05-28",
+      "paid": false,
+      "ref": "78183dfdc12f4a06afe36221897448f3@2027-05-28"
+     },
+     {
+      "person": "ann",
+      "name": "Health insurance",
+      "amount": 140.0,
+      "kind": "fixed",
+      "category": "Care",
+      "id": null,
+      "date": "2027-06-01",
+      "paid": false,
+      "ref": "2da0a393ed3b4748ad956c9fc3a1898f@2027-06-01"
+     },
+     {
+      "person": "ann",
+      "name": "Rent",
+      "amount": 650.0,
+      "kind": "fixed",
+      "mutual": true,
+      "category": "Housing",
+      "id": null,
+      "date": "2027-06-01",
+      "paid": false,
+      "ref": "0d59a47793a243a99d85440dadf83a52@2027-06-01"
+     },
+     {
+      "person": "ann",
+      "name": "Phone",
+      "amount": 18.0,
+      "kind": "fixed",
+      "category": "Subscriptions",
+      "supplier": "Telco",
+      "id": null,
+      "date": "2027-06-05",
+      "paid": false,
+      "ref": "fdc95ba2411549e3af4448e5baa712af@2027-06-05"
+     }
+    ]
+   },
+   {
+    "start": "2027-06-21",
+    "end": "2027-07-21",
+    "items": [
+     {
+      "person": "ann",
+      "name": "Salary",
+      "amount": 2400.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-06-21",
+      "paid": false,
+      "ref": "27cdc177a0074e9cbaf254b6ea778835@2027-06-21"
+     },
+     {
+      "person": "ann",
+      "name": "Savings",
+      "amount": 200.0,
+      "kind": "savings",
+      "id": null,
+      "date": "2027-06-21",
+      "paid": false,
+      "ref": "6aeb139e016841399703f59eba12252a@2027-06-21"
+     },
+     {
+      "person": "ann",
+      "name": "Gym",
+      "amount": 30.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Sport",
+      "id": null,
+      "date": "2027-06-28",
+      "paid": false,
+      "ref": "78183dfdc12f4a06afe36221897448f3@2027-06-28"
+     },
+     {
+      "person": "ann",
+      "name": "Health insurance",
+      "amount": 140.0,
+      "kind": "fixed",
+      "category": "Care",
+      "id": null,
+      "date": "2027-07-01",
+      "paid": false,
+      "ref": "2da0a393ed3b4748ad956c9fc3a1898f@2027-07-01"
+     },
+     {
+      "person": "ann",
+      "name": "Rent",
+      "amount": 650.0,
+      "kind": "fixed",
+      "mutual": true,
+      "category": "Housing",
+      "id": null,
+      "date": "2027-07-01",
+      "paid": false,
+      "ref": "0d59a47793a243a99d85440dadf83a52@2027-07-01"
+     },
+     {
+      "person": "ann",
+      "name": "Phone",
+      "amount": 18.0,
+      "kind": "fixed",
+      "category": "Subscriptions",
+      "supplier": "Telco",
+      "id": null,
+      "date": "2027-07-05",
+      "paid": false,
+      "ref": "fdc95ba2411549e3af4448e5baa712af@2027-07-05"
+     }
+    ]
+   },
+   {
+    "start": "2027-07-21",
+    "end": "2027-08-21",
+    "items": [
+     {
+      "person": "ann",
+      "name": "Salary",
+      "amount": 2400.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-07-21",
+      "paid": false,
+      "ref": "27cdc177a0074e9cbaf254b6ea778835@2027-07-21"
+     },
+     {
+      "person": "ann",
+      "name": "Savings",
+      "amount": 200.0,
+      "kind": "savings",
+      "id": null,
+      "date": "2027-07-21",
+      "paid": false,
+      "ref": "6aeb139e016841399703f59eba12252a@2027-07-21"
+     },
+     {
+      "person": "ann",
+      "name": "Gym",
+      "amount": 30.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Sport",
+      "id": null,
+      "date": "2027-07-28",
+      "paid": false,
+      "ref": "78183dfdc12f4a06afe36221897448f3@2027-07-28"
+     },
+     {
+      "person": "ann",
+      "name": "Health insurance",
+      "amount": 140.0,
+      "kind": "fixed",
+      "category": "Care",
+      "id": null,
+      "date": "2027-08-01",
+      "paid": false,
+      "ref": "2da0a393ed3b4748ad956c9fc3a1898f@2027-08-01"
+     },
+     {
+      "person": "ann",
+      "name": "Rent",
+      "amount": 650.0,
+      "kind": "fixed",
+      "mutual": true,
+      "category": "Housing",
+      "id": null,
+      "date": "2027-08-01",
+      "paid": false,
+      "ref": "0d59a47793a243a99d85440dadf83a52@2027-08-01"
+     },
+     {
+      "person": "ann",
+      "name": "Phone",
+      "amount": 18.0,
+      "kind": "fixed",
+      "category": "Subscriptions",
+      "supplier": "Telco",
+      "id": null,
+      "date": "2027-08-05",
+      "paid": false,
+      "ref": "fdc95ba2411549e3af4448e5baa712af@2027-08-05"
+     }
+    ]
+   },
+   {
+    "start": "2027-08-21",
+    "end": "2027-09-21",
+    "items": [
+     {
+      "person": "ann",
+      "name": "Salary",
+      "amount": 2400.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-08-21",
+      "paid": false,
+      "ref": "27cdc177a0074e9cbaf254b6ea778835@2027-08-21"
+     },
+     {
+      "person": "ann",
+      "name": "Savings",
+      "amount": 200.0,
+      "kind": "savings",
+      "id": null,
+      "date": "2027-08-21",
+      "paid": false,
+      "ref": "6aeb139e016841399703f59eba12252a@2027-08-21"
+     },
+     {
+      "person": "ann",
+      "name": "Gym",
+      "amount": 30.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Sport",
+      "id": null,
+      "date": "2027-08-28",
+      "paid": false,
+      "ref": "78183dfdc12f4a06afe36221897448f3@2027-08-28"
+     },
+     {
+      "person": "ann",
+      "name": "Health insurance",
+      "amount": 140.0,
+      "kind": "fixed",
+      "category": "Care",
+      "id": null,
+      "date": "2027-09-01",
+      "paid": false,
+      "ref": "2da0a393ed3b4748ad956c9fc3a1898f@2027-09-01"
+     },
+     {
+      "person": "ann",
+      "name": "Rent",
+      "amount": 650.0,
+      "kind": "fixed",
+      "mutual": true,
+      "category": "Housing",
+      "id": null,
+      "date": "2027-09-01",
+      "paid": false,
+      "ref": "0d59a47793a243a99d85440dadf83a52@2027-09-01"
+     },
+     {
+      "person": "ann",
+      "name": "Phone",
+      "amount": 18.0,
+      "kind": "fixed",
+      "category": "Subscriptions",
+      "supplier": "Telco",
+      "id": null,
+      "date": "2027-09-05",
+      "paid": false,
+      "ref": "fdc95ba2411549e3af4448e5baa712af@2027-09-05"
+     }
+    ]
+   },
+   {
+    "start": "2027-09-21",
+    "end": "2027-10-21",
+    "items": [
+     {
+      "person": "ann",
+      "name": "Salary",
+      "amount": 2400.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-09-21",
+      "paid": false,
+      "ref": "27cdc177a0074e9cbaf254b6ea778835@2027-09-21"
+     },
+     {
+      "person": "ann",
+      "name": "Savings",
+      "amount": 200.0,
+      "kind": "savings",
+      "id": null,
+      "date": "2027-09-21",
+      "paid": false,
+      "ref": "6aeb139e016841399703f59eba12252a@2027-09-21"
+     },
+     {
+      "person": "ann",
+      "name": "Gym",
+      "amount": 30.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Sport",
+      "id": null,
+      "date": "2027-09-28",
+      "paid": false,
+      "ref": "78183dfdc12f4a06afe36221897448f3@2027-09-28"
+     },
+     {
+      "person": "ann",
+      "name": "Health insurance",
+      "amount": 140.0,
+      "kind": "fixed",
+      "category": "Care",
+      "id": null,
+      "date": "2027-10-01",
+      "paid": false,
+      "ref": "2da0a393ed3b4748ad956c9fc3a1898f@2027-10-01"
+     },
+     {
+      "person": "ann",
+      "name": "Rent",
+      "amount": 650.0,
+      "kind": "fixed",
+      "mutual": true,
+      "category": "Housing",
+      "id": null,
+      "date": "2027-10-01",
+      "paid": false,
+      "ref": "0d59a47793a243a99d85440dadf83a52@2027-10-01"
+     },
+     {
+      "person": "ann",
+      "name": "Phone",
+      "amount": 18.0,
+      "kind": "fixed",
+      "category": "Subscriptions",
+      "supplier": "Telco",
+      "id": null,
+      "date": "2027-10-05",
+      "paid": false,
+      "ref": "fdc95ba2411549e3af4448e5baa712af@2027-10-05"
+     }
+    ]
+   },
+   {
+    "start": "2027-10-21",
+    "end": "2027-11-21",
+    "items": [
+     {
+      "person": "ann",
+      "name": "Salary",
+      "amount": 2400.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-10-21",
+      "paid": false,
+      "ref": "27cdc177a0074e9cbaf254b6ea778835@2027-10-21"
+     },
+     {
+      "person": "ann",
+      "name": "Savings",
+      "amount": 200.0,
+      "kind": "savings",
+      "id": null,
+      "date": "2027-10-21",
+      "paid": false,
+      "ref": "6aeb139e016841399703f59eba12252a@2027-10-21"
+     },
+     {
+      "person": "ann",
+      "name": "Gym",
+      "amount": 30.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Sport",
+      "id": null,
+      "date": "2027-10-28",
+      "paid": false,
+      "ref": "78183dfdc12f4a06afe36221897448f3@2027-10-28"
+     },
+     {
+      "person": "ann",
+      "name": "Health insurance",
+      "amount": 140.0,
+      "kind": "fixed",
+      "category": "Care",
+      "id": null,
+      "date": "2027-11-01",
+      "paid": false,
+      "ref": "2da0a393ed3b4748ad956c9fc3a1898f@2027-11-01"
+     },
+     {
+      "person": "ann",
+      "name": "Rent",
+      "amount": 650.0,
+      "kind": "fixed",
+      "mutual": true,
+      "category": "Housing",
+      "id": null,
+      "date": "2027-11-01",
+      "paid": false,
+      "ref": "0d59a47793a243a99d85440dadf83a52@2027-11-01"
+     },
+     {
+      "person": "ann",
+      "name": "Phone",
+      "amount": 18.0,
+      "kind": "fixed",
+      "category": "Subscriptions",
+      "supplier": "Telco",
+      "id": null,
+      "date": "2027-11-05",
+      "paid": false,
+      "ref": "fdc95ba2411549e3af4448e5baa712af@2027-11-05"
+     }
+    ]
+   },
+   {
+    "start": "2027-11-21",
+    "end": "2027-12-21",
+    "items": [
+     {
+      "person": "ann",
+      "name": "Salary",
+      "amount": 2400.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-11-21",
+      "paid": false,
+      "ref": "27cdc177a0074e9cbaf254b6ea778835@2027-11-21"
+     },
+     {
+      "person": "ann",
+      "name": "Savings",
+      "amount": 200.0,
+      "kind": "savings",
+      "id": null,
+      "date": "2027-11-21",
+      "paid": false,
+      "ref": "6aeb139e016841399703f59eba12252a@2027-11-21"
+     },
+     {
+      "person": "ann",
+      "name": "Gym",
+      "amount": 30.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Sport",
+      "id": null,
+      "date": "2027-11-28",
+      "paid": false,
+      "ref": "78183dfdc12f4a06afe36221897448f3@2027-11-28"
+     },
+     {
+      "person": "ann",
+      "name": "Health insurance",
+      "amount": 140.0,
+      "kind": "fixed",
+      "category": "Care",
+      "id": null,
+      "date": "2027-12-01",
+      "paid": false,
+      "ref": "2da0a393ed3b4748ad956c9fc3a1898f@2027-12-01"
+     },
+     {
+      "person": "ann",
+      "name": "Rent",
+      "amount": 650.0,
+      "kind": "fixed",
+      "mutual": true,
+      "category": "Housing",
+      "id": null,
+      "date": "2027-12-01",
+      "paid": false,
+      "ref": "0d59a47793a243a99d85440dadf83a52@2027-12-01"
+     },
+     {
+      "person": "ann",
+      "name": "Phone",
+      "amount": 18.0,
+      "kind": "fixed",
+      "category": "Subscriptions",
+      "supplier": "Telco",
+      "id": null,
+      "date": "2027-12-05",
+      "paid": false,
+      "ref": "fdc95ba2411549e3af4448e5baa712af@2027-12-05"
+     }
+    ]
+   }
+  ],
+  "bob": [
+   {
+    "start": "2026-12-24",
+    "end": "2027-01-24",
+    "items": [
+     {
+      "person": "bob",
+      "name": "Salary",
+      "amount": 2100.0,
+      "kind": "income",
+      "id": null,
+      "date": "2026-12-24",
+      "paid": false,
+      "ref": "aa3575bd362f46c59ca2539740932ecb@2026-12-24"
+     },
+     {
+      "person": "bob",
+      "name": "Rent",
+      "amount": 1300.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-01-01",
+      "paid": false,
+      "ref": "cb71c0298bd444c9888c1c5d1db42507@2027-01-01"
+     },
+     {
+      "person": "bob",
+      "name": "Rent share",
+      "amount": 650.0,
+      "kind": "income",
+      "mutual": true,
+      "id": null,
+      "date": "2027-01-01",
+      "paid": false,
+      "ref": "a0418709c6754324bf200f83542e4483@2027-01-01"
+     },
+     {
+      "person": "bob",
+      "name": "Energy",
+      "amount": 95.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-01-10",
+      "paid": false,
+      "ref": "ca2dde222ead4a6a960e7e15df352c89@2027-01-10"
+     },
+     {
+      "person": "bob",
+      "name": "Streaming",
+      "amount": 14.0,
+      "kind": "fixed",
+      "credit_card": true,
+      "category": "Subscriptions",
+      "id": null,
+      "date": "2027-01-15",
+      "paid": false,
+      "ref": "3f2886a9bd3e4c5cb1ef2d4ef6f52398@2027-01-15"
+     },
+     {
+      "person": "bob",
+      "name": "Car insurance",
+      "amount": 60.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Car",
+      "id": null,
+      "date": "2027-01-20",
+      "paid": false,
+      "ref": "a20d06175f4c4520a4de3e90b8ee5c47@2027-01-20"
+     }
+    ]
+   },
+   {
+    "start": "2027-01-24",
+    "end": "2027-02-24",
+    "items": [
+     {
+      "person": "bob",
+      "name": "Salary",
+      "amount": 2100.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-01-24",
+      "paid": false,
+      "ref": "aa3575bd362f46c59ca2539740932ecb@2027-01-24"
+     },
+     {
+      "person": "bob",
+      "name": "Rent",
+      "amount": 1300.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-02-01",
+      "paid": false,
+      "ref": "cb71c0298bd444c9888c1c5d1db42507@2027-02-01"
+     },
+     {
+      "person": "bob",
+      "name": "Rent share",
+      "amount": 650.0,
+      "kind": "income",
+      "mutual": true,
+      "id": null,
+      "date": "2027-02-01",
+      "paid": false,
+      "ref": "a0418709c6754324bf200f83542e4483@2027-02-01"
+     },
+     {
+      "person": "bob",
+      "name": "Energy",
+      "amount": 95.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-02-10",
+      "paid": false,
+      "ref": "ca2dde222ead4a6a960e7e15df352c89@2027-02-10"
+     },
+     {
+      "person": "bob",
+      "name": "Streaming",
+      "amount": 14.0,
+      "kind": "fixed",
+      "credit_card": true,
+      "category": "Subscriptions",
+      "id": null,
+      "date": "2027-02-15",
+      "paid": false,
+      "ref": "3f2886a9bd3e4c5cb1ef2d4ef6f52398@2027-02-15"
+     },
+     {
+      "person": "bob",
+      "name": "Car insurance",
+      "amount": 60.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Car",
+      "id": null,
+      "date": "2027-02-20",
+      "paid": false,
+      "ref": "a20d06175f4c4520a4de3e90b8ee5c47@2027-02-20"
+     }
+    ]
+   },
+   {
+    "start": "2027-02-24",
+    "end": "2027-03-24",
+    "items": [
+     {
+      "person": "bob",
+      "name": "Salary",
+      "amount": 2100.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-02-24",
+      "paid": false,
+      "ref": "aa3575bd362f46c59ca2539740932ecb@2027-02-24"
+     },
+     {
+      "person": "bob",
+      "name": "Rent",
+      "amount": 1300.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-03-01",
+      "paid": false,
+      "ref": "cb71c0298bd444c9888c1c5d1db42507@2027-03-01"
+     },
+     {
+      "person": "bob",
+      "name": "Rent share",
+      "amount": 650.0,
+      "kind": "income",
+      "mutual": true,
+      "id": null,
+      "date": "2027-03-01",
+      "paid": false,
+      "ref": "a0418709c6754324bf200f83542e4483@2027-03-01"
+     },
+     {
+      "person": "bob",
+      "name": "Energy",
+      "amount": 95.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-03-10",
+      "paid": false,
+      "ref": "ca2dde222ead4a6a960e7e15df352c89@2027-03-10"
+     },
+     {
+      "person": "bob",
+      "name": "Streaming",
+      "amount": 14.0,
+      "kind": "fixed",
+      "credit_card": true,
+      "category": "Subscriptions",
+      "id": null,
+      "date": "2027-03-15",
+      "paid": false,
+      "ref": "3f2886a9bd3e4c5cb1ef2d4ef6f52398@2027-03-15"
+     },
+     {
+      "person": "bob",
+      "name": "Car insurance",
+      "amount": 60.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Car",
+      "id": null,
+      "date": "2027-03-20",
+      "paid": false,
+      "ref": "a20d06175f4c4520a4de3e90b8ee5c47@2027-03-20"
+     }
+    ]
+   },
+   {
+    "start": "2027-03-24",
+    "end": "2027-04-24",
+    "items": [
+     {
+      "person": "bob",
+      "name": "Salary",
+      "amount": 2100.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-03-24",
+      "paid": false,
+      "ref": "aa3575bd362f46c59ca2539740932ecb@2027-03-24"
+     },
+     {
+      "person": "bob",
+      "name": "Rent",
+      "amount": 1300.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-04-01",
+      "paid": false,
+      "ref": "cb71c0298bd444c9888c1c5d1db42507@2027-04-01"
+     },
+     {
+      "person": "bob",
+      "name": "Rent share",
+      "amount": 650.0,
+      "kind": "income",
+      "mutual": true,
+      "id": null,
+      "date": "2027-04-01",
+      "paid": false,
+      "ref": "a0418709c6754324bf200f83542e4483@2027-04-01"
+     },
+     {
+      "person": "bob",
+      "name": "Energy",
+      "amount": 95.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-04-10",
+      "paid": false,
+      "ref": "ca2dde222ead4a6a960e7e15df352c89@2027-04-10"
+     },
+     {
+      "person": "bob",
+      "name": "Streaming",
+      "amount": 14.0,
+      "kind": "fixed",
+      "credit_card": true,
+      "category": "Subscriptions",
+      "id": null,
+      "date": "2027-04-15",
+      "paid": false,
+      "ref": "3f2886a9bd3e4c5cb1ef2d4ef6f52398@2027-04-15"
+     },
+     {
+      "person": "bob",
+      "name": "Car insurance",
+      "amount": 60.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Car",
+      "id": null,
+      "date": "2027-04-20",
+      "paid": false,
+      "ref": "a20d06175f4c4520a4de3e90b8ee5c47@2027-04-20"
+     }
+    ]
+   },
+   {
+    "start": "2027-04-24",
+    "end": "2027-05-24",
+    "items": [
+     {
+      "person": "bob",
+      "name": "Salary",
+      "amount": 2100.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-04-24",
+      "paid": false,
+      "ref": "aa3575bd362f46c59ca2539740932ecb@2027-04-24"
+     },
+     {
+      "person": "bob",
+      "name": "Rent",
+      "amount": 1300.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-05-01",
+      "paid": false,
+      "ref": "cb71c0298bd444c9888c1c5d1db42507@2027-05-01"
+     },
+     {
+      "person": "bob",
+      "name": "Rent share",
+      "amount": 650.0,
+      "kind": "income",
+      "mutual": true,
+      "id": null,
+      "date": "2027-05-01",
+      "paid": false,
+      "ref": "a0418709c6754324bf200f83542e4483@2027-05-01"
+     },
+     {
+      "person": "bob",
+      "name": "Energy",
+      "amount": 95.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-05-10",
+      "paid": false,
+      "ref": "ca2dde222ead4a6a960e7e15df352c89@2027-05-10"
+     },
+     {
+      "person": "bob",
+      "name": "Streaming",
+      "amount": 14.0,
+      "kind": "fixed",
+      "credit_card": true,
+      "category": "Subscriptions",
+      "id": null,
+      "date": "2027-05-15",
+      "paid": false,
+      "ref": "3f2886a9bd3e4c5cb1ef2d4ef6f52398@2027-05-15"
+     },
+     {
+      "person": "bob",
+      "name": "Car insurance",
+      "amount": 60.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Car",
+      "id": null,
+      "date": "2027-05-20",
+      "paid": false,
+      "ref": "a20d06175f4c4520a4de3e90b8ee5c47@2027-05-20"
+     }
+    ]
+   },
+   {
+    "start": "2027-05-24",
+    "end": "2027-06-24",
+    "items": [
+     {
+      "person": "bob",
+      "name": "Salary",
+      "amount": 2100.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-05-24",
+      "paid": false,
+      "ref": "aa3575bd362f46c59ca2539740932ecb@2027-05-24"
+     },
+     {
+      "person": "bob",
+      "name": "Rent",
+      "amount": 1300.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-06-01",
+      "paid": false,
+      "ref": "cb71c0298bd444c9888c1c5d1db42507@2027-06-01"
+     },
+     {
+      "person": "bob",
+      "name": "Rent share",
+      "amount": 650.0,
+      "kind": "income",
+      "mutual": true,
+      "id": null,
+      "date": "2027-06-01",
+      "paid": false,
+      "ref": "a0418709c6754324bf200f83542e4483@2027-06-01"
+     },
+     {
+      "person": "bob",
+      "name": "Energy",
+      "amount": 95.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-06-10",
+      "paid": false,
+      "ref": "ca2dde222ead4a6a960e7e15df352c89@2027-06-10"
+     },
+     {
+      "person": "bob",
+      "name": "Streaming",
+      "amount": 14.0,
+      "kind": "fixed",
+      "credit_card": true,
+      "category": "Subscriptions",
+      "id": null,
+      "date": "2027-06-15",
+      "paid": false,
+      "ref": "3f2886a9bd3e4c5cb1ef2d4ef6f52398@2027-06-15"
+     },
+     {
+      "person": "bob",
+      "name": "Car insurance",
+      "amount": 60.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Car",
+      "id": null,
+      "date": "2027-06-20",
+      "paid": false,
+      "ref": "a20d06175f4c4520a4de3e90b8ee5c47@2027-06-20"
+     }
+    ]
+   },
+   {
+    "start": "2027-06-24",
+    "end": "2027-07-24",
+    "items": [
+     {
+      "person": "bob",
+      "name": "Salary",
+      "amount": 2100.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-06-24",
+      "paid": false,
+      "ref": "aa3575bd362f46c59ca2539740932ecb@2027-06-24"
+     },
+     {
+      "person": "bob",
+      "name": "Rent",
+      "amount": 1300.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-07-01",
+      "paid": false,
+      "ref": "cb71c0298bd444c9888c1c5d1db42507@2027-07-01"
+     },
+     {
+      "person": "bob",
+      "name": "Rent share",
+      "amount": 650.0,
+      "kind": "income",
+      "mutual": true,
+      "id": null,
+      "date": "2027-07-01",
+      "paid": false,
+      "ref": "a0418709c6754324bf200f83542e4483@2027-07-01"
+     },
+     {
+      "person": "bob",
+      "name": "Energy",
+      "amount": 95.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-07-10",
+      "paid": false,
+      "ref": "ca2dde222ead4a6a960e7e15df352c89@2027-07-10"
+     },
+     {
+      "person": "bob",
+      "name": "Streaming",
+      "amount": 14.0,
+      "kind": "fixed",
+      "credit_card": true,
+      "category": "Subscriptions",
+      "id": null,
+      "date": "2027-07-15",
+      "paid": false,
+      "ref": "3f2886a9bd3e4c5cb1ef2d4ef6f52398@2027-07-15"
+     },
+     {
+      "person": "bob",
+      "name": "Car insurance",
+      "amount": 60.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Car",
+      "id": null,
+      "date": "2027-07-20",
+      "paid": false,
+      "ref": "a20d06175f4c4520a4de3e90b8ee5c47@2027-07-20"
+     }
+    ]
+   },
+   {
+    "start": "2027-07-24",
+    "end": "2027-08-24",
+    "items": [
+     {
+      "person": "bob",
+      "name": "Salary",
+      "amount": 2100.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-07-24",
+      "paid": false,
+      "ref": "aa3575bd362f46c59ca2539740932ecb@2027-07-24"
+     },
+     {
+      "person": "bob",
+      "name": "Rent",
+      "amount": 1300.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-08-01",
+      "paid": false,
+      "ref": "cb71c0298bd444c9888c1c5d1db42507@2027-08-01"
+     },
+     {
+      "person": "bob",
+      "name": "Rent share",
+      "amount": 650.0,
+      "kind": "income",
+      "mutual": true,
+      "id": null,
+      "date": "2027-08-01",
+      "paid": false,
+      "ref": "a0418709c6754324bf200f83542e4483@2027-08-01"
+     },
+     {
+      "person": "bob",
+      "name": "Energy",
+      "amount": 95.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-08-10",
+      "paid": false,
+      "ref": "ca2dde222ead4a6a960e7e15df352c89@2027-08-10"
+     },
+     {
+      "person": "bob",
+      "name": "Streaming",
+      "amount": 14.0,
+      "kind": "fixed",
+      "credit_card": true,
+      "category": "Subscriptions",
+      "id": null,
+      "date": "2027-08-15",
+      "paid": false,
+      "ref": "3f2886a9bd3e4c5cb1ef2d4ef6f52398@2027-08-15"
+     },
+     {
+      "person": "bob",
+      "name": "Car insurance",
+      "amount": 60.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Car",
+      "id": null,
+      "date": "2027-08-20",
+      "paid": false,
+      "ref": "a20d06175f4c4520a4de3e90b8ee5c47@2027-08-20"
+     }
+    ]
+   },
+   {
+    "start": "2027-08-24",
+    "end": "2027-09-24",
+    "items": [
+     {
+      "person": "bob",
+      "name": "Salary",
+      "amount": 2100.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-08-24",
+      "paid": false,
+      "ref": "aa3575bd362f46c59ca2539740932ecb@2027-08-24"
+     },
+     {
+      "person": "bob",
+      "name": "Rent",
+      "amount": 1300.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-09-01",
+      "paid": false,
+      "ref": "cb71c0298bd444c9888c1c5d1db42507@2027-09-01"
+     },
+     {
+      "person": "bob",
+      "name": "Rent share",
+      "amount": 650.0,
+      "kind": "income",
+      "mutual": true,
+      "id": null,
+      "date": "2027-09-01",
+      "paid": false,
+      "ref": "a0418709c6754324bf200f83542e4483@2027-09-01"
+     },
+     {
+      "person": "bob",
+      "name": "Energy",
+      "amount": 95.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-09-10",
+      "paid": false,
+      "ref": "ca2dde222ead4a6a960e7e15df352c89@2027-09-10"
+     },
+     {
+      "person": "bob",
+      "name": "Streaming",
+      "amount": 14.0,
+      "kind": "fixed",
+      "credit_card": true,
+      "category": "Subscriptions",
+      "id": null,
+      "date": "2027-09-15",
+      "paid": false,
+      "ref": "3f2886a9bd3e4c5cb1ef2d4ef6f52398@2027-09-15"
+     },
+     {
+      "person": "bob",
+      "name": "Car insurance",
+      "amount": 60.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Car",
+      "id": null,
+      "date": "2027-09-20",
+      "paid": false,
+      "ref": "a20d06175f4c4520a4de3e90b8ee5c47@2027-09-20"
+     }
+    ]
+   },
+   {
+    "start": "2027-09-24",
+    "end": "2027-10-24",
+    "items": [
+     {
+      "person": "bob",
+      "name": "Salary",
+      "amount": 2100.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-09-24",
+      "paid": false,
+      "ref": "aa3575bd362f46c59ca2539740932ecb@2027-09-24"
+     },
+     {
+      "person": "bob",
+      "name": "Rent",
+      "amount": 1300.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-10-01",
+      "paid": false,
+      "ref": "cb71c0298bd444c9888c1c5d1db42507@2027-10-01"
+     },
+     {
+      "person": "bob",
+      "name": "Rent share",
+      "amount": 650.0,
+      "kind": "income",
+      "mutual": true,
+      "id": null,
+      "date": "2027-10-01",
+      "paid": false,
+      "ref": "a0418709c6754324bf200f83542e4483@2027-10-01"
+     },
+     {
+      "person": "bob",
+      "name": "Energy",
+      "amount": 95.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-10-10",
+      "paid": false,
+      "ref": "ca2dde222ead4a6a960e7e15df352c89@2027-10-10"
+     },
+     {
+      "person": "bob",
+      "name": "Streaming",
+      "amount": 14.0,
+      "kind": "fixed",
+      "credit_card": true,
+      "category": "Subscriptions",
+      "id": null,
+      "date": "2027-10-15",
+      "paid": false,
+      "ref": "3f2886a9bd3e4c5cb1ef2d4ef6f52398@2027-10-15"
+     },
+     {
+      "person": "bob",
+      "name": "Car insurance",
+      "amount": 60.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Car",
+      "id": null,
+      "date": "2027-10-20",
+      "paid": false,
+      "ref": "a20d06175f4c4520a4de3e90b8ee5c47@2027-10-20"
+     }
+    ]
+   },
+   {
+    "start": "2027-10-24",
+    "end": "2027-11-24",
+    "items": [
+     {
+      "person": "bob",
+      "name": "Salary",
+      "amount": 2100.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-10-24",
+      "paid": false,
+      "ref": "aa3575bd362f46c59ca2539740932ecb@2027-10-24"
+     },
+     {
+      "person": "bob",
+      "name": "Rent",
+      "amount": 1300.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-11-01",
+      "paid": false,
+      "ref": "cb71c0298bd444c9888c1c5d1db42507@2027-11-01"
+     },
+     {
+      "person": "bob",
+      "name": "Rent share",
+      "amount": 650.0,
+      "kind": "income",
+      "mutual": true,
+      "id": null,
+      "date": "2027-11-01",
+      "paid": false,
+      "ref": "a0418709c6754324bf200f83542e4483@2027-11-01"
+     },
+     {
+      "person": "bob",
+      "name": "Energy",
+      "amount": 95.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-11-10",
+      "paid": false,
+      "ref": "ca2dde222ead4a6a960e7e15df352c89@2027-11-10"
+     },
+     {
+      "person": "bob",
+      "name": "Streaming",
+      "amount": 14.0,
+      "kind": "fixed",
+      "credit_card": true,
+      "category": "Subscriptions",
+      "id": null,
+      "date": "2027-11-15",
+      "paid": false,
+      "ref": "3f2886a9bd3e4c5cb1ef2d4ef6f52398@2027-11-15"
+     },
+     {
+      "person": "bob",
+      "name": "Car insurance",
+      "amount": 60.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Car",
+      "id": null,
+      "date": "2027-11-20",
+      "paid": false,
+      "ref": "a20d06175f4c4520a4de3e90b8ee5c47@2027-11-20"
+     }
+    ]
+   },
+   {
+    "start": "2027-11-24",
+    "end": "2027-12-24",
+    "items": [
+     {
+      "person": "bob",
+      "name": "Salary",
+      "amount": 2100.0,
+      "kind": "income",
+      "id": null,
+      "date": "2027-11-24",
+      "paid": false,
+      "ref": "aa3575bd362f46c59ca2539740932ecb@2027-11-24"
+     },
+     {
+      "person": "bob",
+      "name": "Rent",
+      "amount": 1300.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-12-01",
+      "paid": false,
+      "ref": "cb71c0298bd444c9888c1c5d1db42507@2027-12-01"
+     },
+     {
+      "person": "bob",
+      "name": "Rent share",
+      "amount": 650.0,
+      "kind": "income",
+      "mutual": true,
+      "id": null,
+      "date": "2027-12-01",
+      "paid": false,
+      "ref": "a0418709c6754324bf200f83542e4483@2027-12-01"
+     },
+     {
+      "person": "bob",
+      "name": "Energy",
+      "amount": 95.0,
+      "kind": "fixed",
+      "category": "Housing",
+      "id": null,
+      "date": "2027-12-10",
+      "paid": false,
+      "ref": "ca2dde222ead4a6a960e7e15df352c89@2027-12-10"
+     },
+     {
+      "person": "bob",
+      "name": "Streaming",
+      "amount": 14.0,
+      "kind": "fixed",
+      "credit_card": true,
+      "category": "Subscriptions",
+      "id": null,
+      "date": "2027-12-15",
+      "paid": false,
+      "ref": "3f2886a9bd3e4c5cb1ef2d4ef6f52398@2027-12-15"
+     },
+     {
+      "person": "bob",
+      "name": "Car insurance",
+      "amount": 60.0,
+      "kind": "fixed",
+      "manual": true,
+      "category": "Car",
+      "id": null,
+      "date": "2027-12-20",
+      "paid": false,
+      "ref": "a20d06175f4c4520a4de3e90b8ee5c47@2027-12-20"
+     }
+    ]
+   }
+  ]
+ },
+ "categories": [
+  "Car",
+  "Care",
+  "Housing",
+  "Sport",
+  "Subscriptions"
+ ]
+}
