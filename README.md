@@ -83,3 +83,7 @@ remove the old card and lists.
   (Linux; see the GitHub workflow).
 - `tests/card-preview.html` shows the card with made-up data and a fake websocket. Serve the repository with a web
   server and open `/tests/card-preview.html`.
+
+## License
+
+[MIT](LICENSE)
