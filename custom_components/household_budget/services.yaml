@@ -2,7 +2,7 @@ start_new_period:
   fields:
     person:
       required: true
-      example: roy
+      example: ann
       selector:
         text:
     start:
@@ -13,7 +13,7 @@ add_item:
   fields:
     person:
       required: true
-      example: roy
+      example: ann
       selector:
         text:
     name:
@@ -68,7 +68,7 @@ import_todo_lists:
   fields:
     person:
       required: true
-      example: roy
+      example: ann
       selector:
         text:
     items_list:
