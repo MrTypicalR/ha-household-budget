@@ -9,7 +9,7 @@
  * Use: type: custom:household-budget-card. Optional: person: <id> (or together) to show only that page, and entry_id.
  * The texts are in Dutch.
  */
-const VERSIE = '0.1.1';
+const VERSIE = '0.1.2';
 const WS = 'household_budget';
 const SOORTEN = { fixed: 'Vaste kosten', variable: 'Losse kosten', income: 'Inkomsten', savings: 'Sparen' };
 const SAMEN = 'together';
