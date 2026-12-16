@@ -88,10 +88,10 @@
       } else if (kind === 'save_wish') {
         result = { id: upsert(D.wishlist, msg.wish) };
       } else if (kind === 'delete') {
-        D.items = D.items.filter((x) => x.id !== msg.id);
-        D.recurring = D.recurring.filter((x) => x.id !== msg.id);
-        D.wishlist = D.wishlist.filter((x) => x.id !== msg.id);
-        D.archive.forEach((p) => { p.items = p.items.filter((x) => x.id !== msg.id); });
+        D.items = D.items.filter((x) => x.id !== msg.item_id);
+        D.recurring = D.recurring.filter((x) => x.id !== msg.item_id);
+        D.wishlist = D.wishlist.filter((x) => x.id !== msg.item_id);
+        D.archive.forEach((p) => { p.items = p.items.filter((x) => x.id !== msg.item_id); });
       } else if (kind === 'set_begin_day') {
         D.people.find((p) => p.id === msg.person).begin_day = msg.day;
       } else if (kind === 'start_period') {

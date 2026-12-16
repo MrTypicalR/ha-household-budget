@@ -249,7 +249,7 @@ class HouseholdBudgetCard extends HTMLElement {
     return this._ws('save_item', { item, ...(x.per && !x.id ? { period_id: x.per.id } : {}) });
   }
 
-  _verwijder(x) { return this._ws('delete', { id: x.id }); }
+  _verwijder(x) { return this._ws('delete', { item_id: x.id }); }
 
   /* Voert wijzigingen uit zonder tussendoor te hertekenen. */
   async _achterElkaar(werk) {

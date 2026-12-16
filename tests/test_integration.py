@@ -123,6 +123,18 @@ async def test_websocket(hass: HomeAssistant, hass_ws_client) -> None:
     while (msg := await client.receive_json())["type"] == "event":
         pass
     assert msg["success"]
+
+    # Deleting: the item is named item_id, because id is the number of the message itself.
+    await client.send_json_auto_id({"type": f"{DOMAIN}/delete", "item_id": item_id})
+    event = None
+    while (msg := await client.receive_json())["type"] == "event":
+        event = msg["event"]
+    assert msg["success"]
+    assert event["items"] == []
+    await client.send_json_auto_id({"type": f"{DOMAIN}/delete", "item_id": "unknown"})
+    while (msg := await client.receive_json())["type"] == "event":
+        pass
+    assert not msg["success"]
     await client.send_json_auto_id({"type": f"{DOMAIN}/save_item", "item": {"person": "nobody", "name": "X"}})
     while (msg := await client.receive_json())["type"] == "event":
         pass

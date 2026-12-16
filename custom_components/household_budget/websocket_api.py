@@ -68,7 +68,8 @@ _COMMANDS = (
     ),
     _command("save_recurring", {vol.Required("item"): dict}, lambda m, msg: {"id": m.save_recurring(msg["item"])}),
     _command("save_wish", {vol.Required("wish"): dict}, lambda m, msg: {"id": m.save_wish(msg["wish"])}),
-    _command("delete", {vol.Required("id"): str}, lambda m, msg: m.delete(msg["id"])),
+    # Not "id": that is the number of the websocket message itself.
+    _command("delete", {vol.Required("item_id"): str}, lambda m, msg: m.delete(msg["item_id"])),
     _command(
         "set_paid",
         {vol.Required("ids"): [str], vol.Required("paid"): bool},
