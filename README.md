@@ -1,5 +1,7 @@
 # Household Budget for Home Assistant
 
+<img src="custom_components/household_budget/brand/icon.png" alt="Household Budget icon" width="96" align="right">
+
 A household budget in Home Assistant: what comes in, what goes out and what is left, per person and together.
 Every person has their own period that starts on a day of their choice (usually when the salary comes in). Fixed
 items come back every period by themselves; variable costs are added in a few taps on the dashboard card.
